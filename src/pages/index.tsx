@@ -25,10 +25,11 @@ export default function Home() {
   return (
     <>
       <SEO
-        /* Leads with "rikospäivystys": the front page already ranks for it
-           (pos. 11, W40). "Rikosasianajaja" stays with /rikosasianajaja/ so
-           the two pages do not compete for the same query. */
-        title="Rikospäivystys 24/7 – asianajaja vastaa itse | Helsinki"
+        /* Leads with "rikospäivystys": the front page ranks for it (pos. 8.2,
+           W45), with "Helsinki" beside it for the local variant.
+           "Rikosasianajaja" stays with /rikosasianajaja/ so the two pages do
+           not compete for the same query. */
+        title="Rikospäivystys 24/7 Helsinki | Asianajaja Adam Huhtamäki"
         /* The number is in the description on purpose: these queries are made
            in a hurry, and a SERP listing that can be dialled without a click
            converts the visit that never becomes a session. Read from CONTACT

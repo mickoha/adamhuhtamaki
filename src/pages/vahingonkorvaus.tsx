@@ -39,7 +39,7 @@ export default function Vahingonkorvaus() {
   return (
     <>
       <SEO
-        title="Vahingonkorvaus | Vaatimusten laatiminen ja torjuminen"
+        title="Vahingonkorvaus rikoksesta | Asianajaja Adam Huhtamäki"
         description="Vahingonkorvaus rikos- tai siviiliasiassa? Laadin perusteltuja korvausvaatimuksia ja torjun perusteettomia vaatimuksia oikeudessa. Ota yhteyttä."
         url={url}
       >

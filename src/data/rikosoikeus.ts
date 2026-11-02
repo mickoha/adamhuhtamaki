@@ -118,7 +118,11 @@ export const RIKOS_FAQ: FaqItem[] = [
   },
   {
     q: 'Mitä rikosasianajajan palvelut maksavat?',
-    a: 'Asianajokulut riippuvat jutun laajuudesta, mutta suuressa osassa tapauksia kulut katetaan joko kotivakuutuksen oikeusturvavakuutuksesta tai valtion varoista maksettavasta oikeusavusta. Selvitän aina toimeksiannon aluksi asiakkaan mahdollisuuden maksuttomaan oikeudenkäyntiin tai vakuutuskorvaukseen.',
+    /* The one answer not shipped as delivered: the client text listed
+       oikeusturva before oikeusapu, left out the määrätty puolustaja and
+       leaned on "maksuton oikeudenkäynti". This is the reference fee answer
+       from faq.ts, word for word. */
+    a: 'Ensimmäinen arvio puhelimessa on 0 €. Jos asia jatkuu, selvitän ennen laskutusta, kattaako oikeusapu, määrätty puolustaja tai oikeusturvavakuutus asianajokulusi. Jos maksat itse, tuntiveloitus on yksityishenkilöille 270 €/h (338,85 €/h sis. alv 25,5 %) ja yrityksille 300 €/h (376,50 €/h sis. alv 25,5 %). Päivystyksessä hinta on sama myös yöllä ja viikonloppuna.',
   },
   {
     q: 'Voiko sama asianajaja avustaa sekä epäiltyä että uhria?',

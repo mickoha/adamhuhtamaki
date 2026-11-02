@@ -13,9 +13,10 @@ export const pageUrl = (path: string): string => {
   return `${SITE_URL}${p}`;
 };
 
-/** Stable node ids so Organization / WebSite / Service resolve to one entity. */
+/** Stable node ids so Organization / WebSite / Service / Person resolve to one entity. */
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
+export const PERSON_ID = `${SITE_URL}/#adam-huhtamaki`;
 
 /**
  * Where the firm actually works. The three cities are named explicitly and the
@@ -31,6 +32,32 @@ export const AREA_SERVED: Record<string, unknown>[] = [
   { '@type': 'City', name: 'Vantaa' },
   { '@type': 'Country', name: 'Finland' },
 ];
+
+/**
+ * The attorney. One node under one @id, so the Organization's member and the
+ * author of every FAQPage resolve to the same person. memberOf is the
+ * membership the footer states; knowsAbout is the four practice areas in the
+ * site's order, the two main areas first.
+ */
+export const personSchema: Record<string, unknown> = {
+  '@type': 'Person',
+  '@id': PERSON_ID,
+  name: 'Adam Huhtamäki',
+  jobTitle: 'Asianajaja',
+  worksFor: { '@id': ORG_ID },
+  memberOf: {
+    '@type': 'Organization',
+    name: 'Suomen Asianajajaliitto',
+    url: 'https://asianajajaliitto.fi/',
+  },
+  knowsAbout: ['Rikosoikeus', 'Pakkokeinot', 'Vahingonkorvaus', 'Riidanratkaisu'],
+  // The attorney's own verified profiles: LinkedIn and the Finnish Bar
+  // Association's lawyer directory (Löydä asianajaja).
+  sameAs: [
+    'https://www.linkedin.com/in/adam-huhtam%C3%A4ki-106908139/',
+    'https://app.loydaasianajaja.fi/Asianajaja/fi/2757748888678743',
+  ],
+};
 
 /**
  * Sitewide identity. Carry every verifiable identifier you have (Y-tunnus,
@@ -85,17 +112,7 @@ export const organizationSchema: Record<string, unknown> = {
   priceRange: '270–300 €/h',
   // The firm is one named attorney; saying so is what lets an answer engine
   // connect the person and the practice.
-  member: {
-    '@type': 'Person',
-    name: 'Adam Huhtamäki',
-    jobTitle: 'Asianajaja',
-    // The attorney's own verified profiles: LinkedIn and the Finnish Bar
-    // Association's lawyer directory (Löydä asianajaja).
-    sameAs: [
-      'https://www.linkedin.com/in/adam-huhtam%C3%A4ki-106908139/',
-      'https://app.loydaasianajaja.fi/Asianajaja/fi/2757748888678743',
-    ],
-  },
+  member: personSchema,
   knowsLanguage: ['fi', 'fi-FI'],
   areaServed: AREA_SERVED,
   /**
@@ -158,6 +175,10 @@ export const faqPageSchemaFrom = (
 ): Record<string, unknown> => ({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
+  // The answers are the attorney's own, in the first person, so he is the
+  // author. Same stamp as the visible "Päivitetty" date and the Service nodes.
+  author: personSchema,
+  dateModified: CONTENT_UPDATED_ISO,
   mainEntity: items.map((item) => ({
     '@type': 'Question',
     name: item.q,

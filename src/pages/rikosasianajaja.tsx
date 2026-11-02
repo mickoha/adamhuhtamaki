@@ -35,7 +35,7 @@ export default function Rikosasianajaja() {
   return (
     <>
       <SEO
-        title="Kokenut rikosasianajaja | Helsinki, Espoo & Vantaa"
+        title="Rikosasianajaja Helsinki: päivystys 24/7 | Adam Huhtamäki"
         /* Client copy, with one change: the supplied "Hoidamme" is plural and
            the site speaks in the first person singular everywhere. */
         description="Etsitkö kokenutta rikosasianajajaa? Hoidan vakavat rikosasiat, talousrikokset ja huumausainerikokset pääkaupunkiseudulla ja koko Suomessa. Ota yhteyttä."
