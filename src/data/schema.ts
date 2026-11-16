@@ -108,8 +108,9 @@ export const organizationSchema: Record<string, unknown> = {
     addressLocality: COMPANY.city,
     addressCountry: COMPANY.country,
   },
-  // Rates as published in the Hinnasto section, VAT-exclusive.
-  priceRange: '270–300 €/h',
+  // Published hourly rates: net amounts plus VAT, with gross amounts alongside.
+  priceRange:
+    'Yksityishenkilöt 270 €/h + alv (338,85 €/h sis. alv), yritykset 300 €/h + alv (376,50 €/h sis. alv)',
   // The firm is one named attorney; saying so is what lets an answer engine
   // connect the person and the practice.
   member: personSchema,

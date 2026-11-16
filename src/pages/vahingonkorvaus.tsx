@@ -1,6 +1,7 @@
 import SEO from '@/components/SEO';
 import JsonLd from '@/components/JsonLd';
 import {
+  organizationSchema,
   serviceSchema,
   breadcrumbSchema,
   faqPageSchemaFrom,
@@ -43,6 +44,10 @@ export default function Vahingonkorvaus() {
         description="Vahingonkorvaus rikos- tai siviiliasiassa? Laadin perusteltuja korvausvaatimuksia ja torjun perusteettomia vaatimuksia oikeudessa. Ota yhteyttä."
         url={url}
       >
+        {/* The full Organization node, as on / and /yhteystiedot/: the
+            Service's provider @id resolves on this page and sameAs reaches
+            every service page. */}
+        <JsonLd data={organizationSchema} />
         <JsonLd
           data={serviceSchema({
             name: 'Vahingonkorvausasiat',

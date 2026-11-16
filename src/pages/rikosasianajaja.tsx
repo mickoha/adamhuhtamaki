@@ -1,6 +1,7 @@
 import SEO from '@/components/SEO';
 import JsonLd from '@/components/JsonLd';
 import {
+  organizationSchema,
   serviceSchema,
   breadcrumbSchema,
   faqPageSchemaFrom,
@@ -36,11 +37,14 @@ export default function Rikosasianajaja() {
     <>
       <SEO
         title="Rikosasianajaja Helsinki: päivystys 24/7 | Adam Huhtamäki"
-        /* Client copy, with one change: the supplied "Hoidamme" is plural and
-           the site speaks in the first person singular everywhere. */
-        description="Etsitkö kokenutta rikosasianajajaa? Hoidan vakavat rikosasiat, talousrikokset ja huumausainerikokset pääkaupunkiseudulla ja koko Suomessa. Ota yhteyttä."
+        /* Location, both client roles, 24/7 and the free first phone assessment. */
+        description="Rikosasianajaja Helsingissä: toimin epäillyn puolustajana ja asianomistajan avustajana. Päivystys 24/7, vastaan itse. Ensimmäinen arvio puhelimessa 0 €."
         url={url}
       >
+        {/* The full Organization node, as on / and /yhteystiedot/: the
+            Service's provider @id resolves on this page and sameAs reaches
+            every service page. */}
+        <JsonLd data={organizationSchema} />
         <JsonLd
           data={serviceSchema({
             name: 'Rikosasianajajan palvelut',

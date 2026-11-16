@@ -1,6 +1,7 @@
 import SEO from '@/components/SEO';
 import JsonLd from '@/components/JsonLd';
 import {
+  organizationSchema,
   serviceSchema,
   breadcrumbSchema,
   faqPageSchemaFrom,
@@ -43,6 +44,10 @@ export default function Riidanratkaisu() {
         description="Työsuhderiita, sopimusriita tai kuluttajariita? Avustan yrityksiä ja yksityishenkilöitä neuvotteluissa ja oikeudenkäynneissä. Ota yhteyttä."
         url={url}
       >
+        {/* The full Organization node, as on / and /yhteystiedot/: the
+            Service's provider @id resolves on this page and sameAs reaches
+            every service page. */}
+        <JsonLd data={organizationSchema} />
         <JsonLd
           data={serviceSchema({
             name: 'Riidanratkaisu ja oikeudenkäynnit',

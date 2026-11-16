@@ -1,6 +1,7 @@
 import SEO from '@/components/SEO';
 import JsonLd from '@/components/JsonLd';
 import {
+  organizationSchema,
   serviceSchema,
   breadcrumbSchema,
   faqPageSchemaFrom,
@@ -45,10 +46,15 @@ export default function Pakkokeinot() {
   return (
     <>
       <SEO
-        title="Pakkokeinot & Puolustus | Vangitseminen ja takavarikko"
-        description="Uhattiinko sinua vangitsemisella tai takavarikolla? Kokenut asianajaja riitauttaa poliisin pakkokeinovaatimukset Helsingissä ja koko Suomessa. Soita heti!"
+        /* Exact target term first; first person singular like every page. */
+        title="Vangitsemisvaatimus ja pakkokeinot | Asianajaja Huhtamäki"
+        description="Vangitsemisvaatimus, takavarikko tai kotietsintä? Riitautan perusteettomat pakkokeinot. Päivystys 24/7, vastaan itse. Ensimmäinen arvio puhelimessa 0 €."
         url={url}
       >
+        {/* The full Organization node, as on / and /yhteystiedot/: the
+            Service's provider @id resolves on this page and sameAs reaches
+            every service page. */}
+        <JsonLd data={organizationSchema} />
         <JsonLd
           data={serviceSchema({
             name: 'Pakkokeinoasiat',
