@@ -42,8 +42,12 @@ export const KORVAUS_BLOCKS: DisputeBlock[] = [
   },
 ];
 
-/** All three answers are complete as delivered — no placeholders here. */
+/** Shared answers for the visible FAQ and this page's FAQPage schema. */
 export const KORVAUS_FAQ: FaqItem[] = [
+  {
+    q: 'Miten vaadin vahingonkorvausta rikoksesta?',
+    a: 'Kun olet joutunut rikoksen uhriksi, laadin puolestasi yksilöidyn vahingonkorvausvaatimuksen ja ajan sitä käräjäoikeudessa. Vakavissa rikoksissa tuomioistuin voi määrätä asianomistajalle oikeudenkäyntiavustajan, jolloin palkkio maksetaan valtion varoista. Tarkistan tilanteesi puhelimessa ennen laskutusta. Ensimmäinen arvio puhelimessa on 0 €.',
+  },
   {
     q: 'Mitä kuluja rikoksen uhri voi vaatia korvattavaksi?',
     a: 'Rikosasiassa asianomistaja voi vaatia korvausta suorista esine- ja omaisuusvahingoista, sairaanhoito- ja terapiakuluista, ansionmenetyksestä sekä kivusta, särystä ja kärsimyksestä oikeuskäytännön mukaisten taulukoiden mukaisesti.',

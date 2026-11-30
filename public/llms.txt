@@ -1,10 +1,10 @@
 # Asianajotoimisto Adam Huhtamäki
 
-> Asianajotoimisto Adam Huhtamäki on rikosoikeuteen erikoistunut suomalainen
-> asianajotoimisto. Se avustaa rikoksesta epäiltyjä, asianomistajia ja yhtiöitä
-> esitutkinnasta hovioikeuteen sekä vakavissa pakkokeinoasioissa, kuten
-> vangitsemisvaatimuksissa, takavarikoissa ja kotietsinnöissä. Toimialue on
-> pääkaupunkiseutu ja koko Suomi.
+> Asianajotoimisto Adam Huhtamäki on rikosoikeuteen erikoistunut
+> asianajotoimisto Helsingissä. Avustan rikoksesta epäiltyjä, asianomistajia
+> ja yhtiöitä esitutkinnasta hovioikeuteen sekä vakavissa pakkokeinoasioissa,
+> kuten vangitsemisvaatimuksissa, takavarikoissa ja kotietsinnöissä.
+> Toimialueeni on Helsinki ja muu pääkaupunkiseutu sekä koko Suomi.
 
 Adam Huhtamäki vastaa rikospäivystykseen itse 24/7, myös iltaisin ja
 viikonloppuisin. Jos hän on oikeudessa, hän soittaa takaisin heti istunnon
@@ -15,11 +15,11 @@ soitolla päivystysnumeroon tai yhteydenottopyynnöllä etusivun lomakkeella.
 
 ## Mitä teen
 
-- **Rikosoikeus**: avustaminen vakavissa rikosasioissa – väkivalta- ja
-  henkirikokset, huume-, talous- ja seksuaalirikokset – esitutkinnasta
-  hovioikeuteen, sekä epäillyn että asianomistajan puolella. Lisäksi
-  virkarikokset ja työturvallisuusrikokset; työturvallisuusasioissa
-  avustetaan sekä työntekijää että yhtiötä.
+- **Rikosoikeus**: avustan vakavissa rikosasioissa, kuten väkivalta- ja
+  henkirikoksissa sekä huume-, talous- ja seksuaalirikoksissa, esitutkinnasta
+  hovioikeuteen. Toimin sekä epäillyn että asianomistajan avustajana.
+  Lisäksi hoidan virkarikoksia ja työturvallisuusrikoksia;
+  työturvallisuusasioissa avustan joko työntekijää tai yhtiötä.
 - **Pakkokeinot**: vangitsemisvaatimukset, matkustuskielto, takavarikko ja
   vakuustakavarikko sekä kotietsintä ja niiden laillisuuden riitauttaminen.
 - **Vahingonkorvaus**: korvausvaatimusten ajaminen ja niiden torjunta.
@@ -41,14 +41,15 @@ soitolla päivystysnumeroon tai yhteydenottopyynnöllä etusivun lomakkeella.
 
 - [Etusivu](https://adamhuhtamaki.fi/): erikoisalat, palkkiot, usein kysytyt
   kysymykset ja yhteydenotto.
-- [Rikosasianajaja](https://adamhuhtamaki.fi/rikosasianajaja/): avustaminen
-  vakavissa rikosasioissa esitutkinnasta hovioikeuteen, sekä epäillyn että
-  asianomistajan puolella.
+- [Rikosasianajaja Helsingissä](https://adamhuhtamaki.fi/rikosasianajaja/):
+  avustan vakavissa rikosasioissa esitutkinnasta hovioikeuteen sekä
+  epäillyn että asianomistajan puolella.
 - [Pakkokeinot](https://adamhuhtamaki.fi/pakkokeinot/): vangitsemisvaatimus,
   matkustuskielto, takavarikko ja kotietsintä sekä niiden laillisuuden
   riitauttaminen.
-- [Vahingonkorvaus](https://adamhuhtamaki.fi/vahingonkorvaus/):
-  korvausvaatimusten laatiminen ja perusteettomien vaatimusten torjunta.
+- [Vahingonkorvaus rikoksesta](https://adamhuhtamaki.fi/vahingonkorvaus/):
+  laadin korvausvaatimuksia vahinkoa kärsineille ja torjun perusteettomia
+  vaatimuksia rikos- ja siviiliasioissa.
 - [Riidanratkaisu](https://adamhuhtamaki.fi/riidanratkaisu/): työsuhde- ja
   sopimusriidat sekä kuluttajariidat, neuvotellen tai oikeudessa.
 - [Yhteystiedot](https://adamhuhtamaki.fi/yhteystiedot/): päivystysnumero,
@@ -59,7 +60,8 @@ soitolla päivystysnumeroon tai yhteydenottopyynnöllä etusivun lomakkeella.
 - Nimi: Asianajotoimisto Adam Huhtamäki Oy
 - Asianajaja: Adam Huhtamäki, Suomen Asianajajaliiton jäsen
 - Y-tunnus: 3651214-7
-- Toiminta-alue: pääkaupunkiseutu ja koko Suomi
+- Toiminta-alue: Helsinki ja muu pääkaupunkiseutu sekä koko Suomi
+- Postiosoite: Viipurinkatu 12 L 156, 00510 Helsinki
 - Verkkosivu: https://adamhuhtamaki.fi
 - Päivystys: +358 45 873 6007, 24/7
 - Sähköposti: toimisto@adamhuhtamaki.fi
