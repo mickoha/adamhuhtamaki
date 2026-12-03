@@ -41,7 +41,10 @@ export default function Riidanratkaisu() {
     <>
       <SEO
         title="Asianajaja riita-asioissa | Riidanratkaisu Helsinki"
-        description="Työsuhderiita, sopimusriita tai kuluttajariita? Avustan yrityksiä ja yksityishenkilöitä neuvotteluissa ja oikeudenkäynneissä. Ota yhteyttä."
+        /* Opens on the query the page ranks for ("riidanratkaisu"), not on
+           työsuhderiita: employment law is on CLAUDE.md's "not for" list, so
+           the snippet must not pull that searcher in. */
+        description="Riidanratkaisu Helsingissä: avustan sopimus- ja kuluttajariidoissa neuvotteluista käräjä- ja hovioikeuteen. Selvitän oikeusturvavakuutuksesi heti alussa."
         url={url}
       >
         {/* The full Organization node, as on / and /yhteystiedot/: the
