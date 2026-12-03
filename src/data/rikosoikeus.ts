@@ -117,6 +117,13 @@ export const RIKOS_FAQ: FaqItem[] = [
     a: 'Yhteyttä kannattaa ottaa välittömästi, kun olet saanut kutsun poliisikuulusteluun joko epäiltynä tai asianomistajana. Avustajan läsnäolo jo ensimmäisissä kuulusteluissa on ratkaisevan tärkeää koko loppuprosessin kannalta.',
   },
   {
+    /* Answers "rikosasianajaja helsinki" / "rikosasiat helsinki": the only
+       place outside the hero where the body text names the city. Meeting
+       places as in yhteystiedot.ts, area as in faq.ts. */
+    q: 'Hoidatko rikosasioita Helsingissä ja muualla Suomessa?',
+    a: 'Kyllä. Olen rikosasianajaja Helsingissä ja hoidan rikosasioita koko pääkaupunkiseudulla: Helsingissä, Espoossa, Vantaalla ja Kauniaisissa. Laajoja toimeksiantoja hoidan myös muualla Suomessa. Päivystysnumeroon vastaan itse 24/7, ja tapaan asiakkaani tarvittaessa poliisiasemalla, tutkintavankilassa tai oikeustalolla.',
+  },
+  {
     q: 'Mitä rikosasianajajan palvelut maksavat?',
     /* The one answer not shipped as delivered: the client text listed
        oikeusturva before oikeusapu, left out the määrätty puolustaja and

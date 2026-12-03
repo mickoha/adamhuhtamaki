@@ -66,11 +66,17 @@ export default function Rikosasianajaja() {
       <Nav />
       <main>
         <ServiceHero
-          kicker="Kokenut rikosasianajaja"
-          title="Vakavat rikokset ovat työni ydin"
-          titleClass="text-[56px] leading-[1.05] max-md:text-[38px] max-md:leading-[1.08]"
+          /* The H1 now opens with "Rikosasianajaja Helsingissä" (the page's
+             target query and its local variant), so the kicker carries the
+             päivystys claim instead of repeating the term above it. */
+          kicker="Päivystys 24/7, vastaan itse"
+          title="Rikosasianajaja Helsingissä: vakavat rikokset ovat työni ydin"
+          /* One size down from the default: the title is twice as long, and
+             "Rikosasianajaja" must fit a 320px screen on one line. Balanced so
+             "ydin" is not left alone on the last line at desktop widths. */
+          titleClass="text-balance text-[52px] leading-[1.08] max-md:text-[33px] max-md:leading-[1.12]"
           lede={[
-            'Kokenut rikosasianajaja turvaa oikeutesi ja huolehtii edustuksestasi koko rikosprosessin ajan. Avustan sekä rikoksesta epäiltyjä että asianomistajia eli rikoksen uhreja prosessin jokaisessa vaiheessa: poliisin suorittamassa esitutkinnassa, syyteharkinnassa, käräjäoikeuden pääkäsittelyssä ja tarvittaessa muutoksenhaussa hovioikeuteen.',
+            'Hoidan rikosasioita Helsingissä ja vastaan päivystysnumeroon itse 24/7, myös yöllä ja viikonloppuna. Avustan sekä rikoksesta epäiltyjä että asianomistajia eli rikoksen uhreja prosessin jokaisessa vaiheessa: poliisin suorittamassa esitutkinnassa, syyteharkinnassa, käräjäoikeuden pääkäsittelyssä ja tarvittaessa muutoksenhaussa hovioikeuteen.',
             'Toimin pääasiassa pääkaupunkiseudun alueella, mutta hoidan laajoja toimeksiantoja valtakunnallisesti.',
           ]}
           pullQuote="Jokainen rikosasia vaatii yksilöllistä perehtymistä ja tarkkaa taktikointia."
