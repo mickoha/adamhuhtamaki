@@ -44,9 +44,11 @@ soitolla päivystysnumeroon tai yhteydenottopyynnöllä etusivun lomakkeella.
 - [Rikosasianajaja Helsingissä](https://adamhuhtamaki.fi/rikosasianajaja/):
   avustan vakavissa rikosasioissa esitutkinnasta hovioikeuteen sekä
   epäillyn että asianomistajan puolella.
-- [Pakkokeinot](https://adamhuhtamaki.fi/pakkokeinot/): vangitsemisvaatimus,
-  matkustuskielto, takavarikko ja kotietsintä sekä niiden laillisuuden
-  riitauttaminen.
+- [Vangitsemisvaatimus ja muut pakkokeinot](https://adamhuhtamaki.fi/pakkokeinot/):
+  vangitsemisvaatimus, matkustuskielto, takavarikko ja kotietsintä sekä niiden
+  laillisuuden riitauttaminen. Jos poliisi vaatii läheisesi vangitsemista, voit
+  soittaa päivystysnumeroon hänen puolestaan. Vangitsemisistunto on
+  järjestettävä viimeistään neljäntenä vuorokautena kiinniotosta.
 - [Vahingonkorvaus rikoksesta](https://adamhuhtamaki.fi/vahingonkorvaus/):
   laadin korvausvaatimuksia vahinkoa kärsineille ja torjun perusteettomia
   vaatimuksia rikos- ja siviiliasioissa.

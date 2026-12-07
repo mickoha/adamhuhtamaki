@@ -1,5 +1,6 @@
 import type { FaqItem } from '@/data/faq';
 import type { CaseType } from '@/data/rikosoikeus';
+import { CONTACT } from '@/data/site';
 import { TAYDENNA, fill } from '@/data/taydenna';
 import vangitseminen from '@images/pakkokeinot-vangitseminen.jpg';
 import takavarikko from '@images/pakkokeinot-takavarikko.jpg';
@@ -52,11 +53,19 @@ export const PAKKOKEINOT_CARDS: CaseType[] = [
 ];
 
 /**
- * Answer 1 carries the statutory deadline for the vangitsemisistunto. It is a
- * legal figure, so it is read from taydenna.ts rather than written here — it
- * must be verified against pakkokeinolaki before launch, not guessed.
+ * Item 1 answers the relative's question about a detention request.
+ * The four existing items below it remain unchanged.
+ * Answers 1 and 2 read the detention hearing deadline from taydenna.ts.
+ * Answer 1 reads the emergency number from CONTACT.
  */
 export const PAKKOKEINOT_FAQ: FaqItem[] = [
+  {
+    q: 'Poliisi vaatii läheiseni vangitsemista. Mitä teen?',
+    a: `Soita heti päivystysnumeroon ${CONTACT.phoneDisplay}, myös yöllä tai viikonloppuna. Vastaan itse, ja voit läheisenä ottaa minuun yhteyttä hänen puolestaan. Kiinni otetulla on oikeus valita avustajansa. Käräjäoikeus käsittelee vangitsemisvaatimuksen vangitsemisistunnossa, joka on järjestettävä viimeistään ${fill(
+      TAYDENNA.vangitsemisistunnonMaaraaika,
+      'vangitsemisistunnon määräaika',
+    )} kiinniotosta. Puolustuksen valmistelu on siksi aloitettava heti. Ensimmäinen arvio puhelimessa on 0 €. Selvitän ennen laskutusta, kattaako oikeusapu, määrätty puolustaja tai oikeusturvavakuutus asianajokulut.`,
+  },
   {
     q: 'Kuinka nopeasti asianajaja pitää kutsua pakkokeinoistuntoon?',
     a: `Asianajaja tulee kutsua paikalle välittömästi kiinnioton jälkeen tai heti, kun poliisi ilmoittaa tekevänsä vangitsemisvaatimuksen. Vangitsemisistunto on järjestettävä viimeistään ${fill(
