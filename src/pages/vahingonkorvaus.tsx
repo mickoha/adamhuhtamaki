@@ -73,7 +73,7 @@ export default function Vahingonkorvaus() {
           /* 52px, not 56: the title carries a colon and a long second clause
              and has to stay at three lines or fewer at 1400px. */
           titleClass="text-[52px] leading-[1.08] max-md:text-[33px] max-md:leading-[1.12]"
-          title="Vahingonkorvaus: Vaatimusten laatiminen ja torjuminen"
+          title="Vahingonkorvaus rikoksesta: vaatimukset ja torjunta"
           /* No region line — the client's text does not claim one, so none
              was invented. */
           lede={[

@@ -96,9 +96,10 @@ export default function SiteFooter() {
         className="pointer-events-none absolute inset-0 bg-[linear-gradient(100deg,rgba(22,24,38,0.97)_0%,rgba(22,24,38,0.93)_46%,rgba(22,24,38,0.78)_100%)]"
       />
 
-      {/* pb-26 (104px) on mobile is load-bearing: it keeps the fixed
-          "Soita 24/7" pill off the legal text. Never take it below 88px. */}
-      <div className="relative mx-auto w-full max-w-[1400px] px-[56px] pb-[30px] pt-[76px] max-md:px-5 max-md:pb-26 max-md:pt-12">
+      {/* Reserve 104px below the footer content at every viewport width so
+          the fixed call pill does not cover the legal links or settings button
+          when the visitor reaches the bottom of the page. */}
+      <div className="relative mx-auto w-full max-w-[1400px] px-[56px] pb-[104px] pt-[76px] max-md:px-5 max-md:pb-26 max-md:pt-12">
         {/* items-center centres the shorter right column against the taller
             left one in the desktop grid. In the mobile flex column that
             same property would centre every block horizontally, so it is

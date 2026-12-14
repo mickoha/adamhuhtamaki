@@ -56,7 +56,7 @@ export default function Yhteystiedot() {
           title="Yhteystiedot – Asianajotoimisto Adam Huhtamäki"
           titleClass="text-[54px] leading-[1.06] max-md:text-[34px] max-md:leading-[1.1]"
           lede={[
-            'Voit olla minuun yhteydessä puhelimitse, sähköpostilla tai jättämällä yhteydenottopyynnön. Vakavissa rikosasioissa ja pakkokeinotilanteissa tavoitat minut 24/7 päivystysnumerosta. Ensimmäinen puhelu ja tilannearvio ovat aina maksuttomia, emmekä sido sinua toimeksiantoon.',
+            'Voit olla minuun yhteydessä puhelimitse, sähköpostilla tai jättämällä yhteydenottopyynnön. Vakavissa rikosasioissa ja pakkokeinotilanteissa tavoitat minut 24/7 päivystysnumerosta. Ensimmäinen puhelu ja tilannearvio ovat aina maksuttomia eivätkä sido sinua toimeksiantoon.',
           ]}
           pullQuote="Mitä aiemmin puolustus tai riidanratkaisu aloitetaan, sitä paremmin voin turvata oikeutesi."
           /* Yhteystiedot heti heroon: tälle sivulle tullaan hakemaan numeroa,

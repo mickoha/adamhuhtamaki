@@ -144,13 +144,16 @@ export default function Nav() {
   return (
     <header
       data-track-location="nav"
-      className={`sticky top-0 z-40 px-[56px] py-[18px] transition-[background-color,border-color,backdrop-filter] duration-[220ms] max-md:px-5 max-md:py-[14px] ${
+      className={`sticky top-0 z-40 px-[56px] py-[18px] transition-[background-color,border-color,backdrop-filter] duration-[220ms] min-[901px]:max-[1012px]:px-8 max-md:px-5 max-md:py-[14px] ${
         scrolled
           ? 'border-b border-site-divider bg-[rgba(22,24,38,0.86)] backdrop-blur-[14px]'
           : 'border-b border-transparent bg-[rgba(22,24,38,0.28)] backdrop-blur-[4px]'
       } max-md:border-b max-md:border-site-divider max-md:bg-[rgba(22,24,38,0.9)] max-md:backdrop-blur-[14px]`}
     >
-      <div className="mx-auto flex w-full max-w-[1400px] items-center gap-8 max-md:gap-4">
+      {/* At its full gaps the desktop row needs 995px, so just above the 900px
+          switch it pushed the päivystys button off the right edge. The
+          901 to 1012px steps tighten it to fit, with room for a scrollbar. */}
+      <div className="mx-auto flex w-full max-w-[1400px] items-center gap-8 max-[1012px]:gap-4">
         <Link
           href="/"
           data-track-click="nav_logo"
@@ -171,7 +174,7 @@ export default function Nav() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="flex items-center gap-6 max-md:hidden">
+        <nav className="flex items-center gap-6 max-[1012px]:gap-4 max-md:hidden">
           {NAV_LINKS.map((l) => (
             <Link
               key={l.href}
@@ -223,7 +226,7 @@ export default function Nav() {
         <a
           href={`tel:${CONTACT.phone}`}
           data-track-click="nav_paivystys"
-          className="btn btn-primary flex-none px-[16px] py-[9px] text-[13.5px] max-md:hidden"
+          className="btn btn-primary flex-none px-[16px] py-[9px] text-[13.5px] max-[1012px]:px-3 max-md:hidden"
         >
           Rikospäivystys 24/7
         </a>

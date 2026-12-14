@@ -1,9 +1,10 @@
 import { CONTACT } from '@/data/site';
 
 /**
- * The floating päivystys pill — the one CTA that follows the visitor down the
- * whole page. It sits bottom-right on every view; the cookie banner is placed
- * above it so the two never overlap.
+ * The floating päivystys pill follows the visitor on every page.
+ * Desktop shows the number for visitors dialling on another device.
+ * Mobile keeps Soita 24/7. The desktop text retains two lines at
+ * 10px and 15px with line-height 1.2 to preserve banner clearance.
  */
 export default function EmergencyFab() {
   return (
@@ -15,10 +16,15 @@ export default function EmergencyFab() {
     >
       <span className="site-pulse block h-[10px] w-[10px] flex-none rounded-full bg-site-accent-300" />
       <span className="flex flex-col leading-[1.2]">
-        <span className="text-[10px] uppercase tracking-[0.18em] text-site-accent-400 max-md:hidden">
-          Rikospäivystys
+        <span className="whitespace-nowrap text-[10px] uppercase tracking-[0.18em] text-site-accent-400 max-md:hidden">
+          Rikospäivystys 24/7
         </span>
-        <span className="text-[15px] whitespace-nowrap">Soita 24/7</span>
+        <span className="whitespace-nowrap text-[15px] max-md:hidden">
+          {CONTACT.phoneDisplay}
+        </span>
+        <span className="hidden whitespace-nowrap text-[15px] max-md:block">
+          Soita 24/7
+        </span>
       </span>
     </a>
   );

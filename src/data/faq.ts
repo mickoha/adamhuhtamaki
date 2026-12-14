@@ -1,3 +1,5 @@
+import { CONTACT } from '@/data/site';
+
 export interface FaqItem {
   q: string;
   a: string;
@@ -15,8 +17,8 @@ export interface FaqItem {
  */
 export const FAQ: FaqItem[] = [
   {
-    q: 'Mihin aikaan rikospäivystykseen voi soittaa?',
-    a: 'Mihin aikaan tahansa. Rikospäivystys on auki 24/7, ja vastaan puhelimeen itse myös öisin ja viikonloppuisin. Jos en pääse heti vastaamaan, soitan takaisin, kun vapaudun oikeussalista tai poliisiasemalta. Ensimmäinen arvio puhelimessa on 0 €.',
+    q: 'Mistä löydän rikospäivystyksen Helsingissä yöllä tai viikonloppuna?',
+    a: `Soita rikospäivystykseeni numeroon ${CONTACT.phoneDisplay}. Olen asianajaja Adam Huhtamäki ja vastaan puhelimeen itse 24/7, myös öisin, viikonloppuisin ja pyhinä. Jos en pääse heti vastaamaan, soitan takaisin, kun vapaudun oikeussalista tai poliisiasemalta. Toimin Helsingissä ja muualla pääkaupunkiseudulla, tarvittaessa koko Suomessa. Ensimmäinen arvio puhelimessa on 0 €.`,
   },
   {
     q: 'Paljonko rikospäivystykseen soittaminen maksaa?',
