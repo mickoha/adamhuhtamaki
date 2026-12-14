@@ -78,8 +78,11 @@ export default function Pakkokeinot() {
         <ServiceHero
           kicker="Pakkokeinoihin erikoistunut asianajaja"
           /* One size down from the rikosasianajaja H1: the sentence is longer
-             and has to stay at three lines or fewer at 1400px. */
-          titleClass="text-[52px] leading-[1.08] max-md:text-[33px] max-md:leading-[1.12]"
+             and has to stay at three lines or fewer at 1400px.
+             "takavarikkoasioissa" cannot wrap and sets the two smaller sizes:
+             at 52px it is wider than the column from 901 to 966px, and at
+             33px wider than a 320px phone leaves it. */
+          titleClass="text-[52px] leading-[1.08] min-[901px]:max-[990px]:text-[46px] max-md:text-[32px] max-md:leading-[1.12]"
           title="Pakkokeinot: Asianajaja apunasi vangitsemis- ja takavarikkoasioissa"
           lede={[
             <>
