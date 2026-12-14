@@ -3,7 +3,14 @@ import { CONTACT } from '@/data/site';
 export interface FaqItem {
   q: string;
   a: string;
+  /** Turns these words of `a` into a link (FaqBand only). The text itself does
+   *  not change, so the FAQPage schema still matches what is on the page. */
+  link?: { text: string; href: string };
 }
+
+/** The reference fee answer. State it the same way everywhere. */
+export const FEE_ANSWER =
+  'Ensimmäinen arvio puhelimessa on 0 €. Jos asia jatkuu, selvitän ennen laskutusta, kattaako oikeusapu, määrätty puolustaja tai oikeusturvavakuutus asianajokulusi. Jos maksat itse, tuntiveloitus on yksityishenkilöille 270 €/h (338,85 €/h sis. alv 25,5 %) ja yrityksille 300 €/h (376,50 €/h sis. alv 25,5 %). Päivystyksessä hinta on sama myös yöllä ja viikonloppuna.';
 
 /**
  * FAQ copy lives here so the visible accordion and the FAQPage JSON-LD are
@@ -22,7 +29,7 @@ export const FAQ: FaqItem[] = [
   },
   {
     q: 'Paljonko rikospäivystykseen soittaminen maksaa?',
-    a: 'Ensimmäinen arvio puhelimessa on 0 €. Jos asia jatkuu, selvitän ennen laskutusta, kattaako oikeusapu, määrätty puolustaja tai oikeusturvavakuutus asianajokulusi. Jos maksat itse, tuntiveloitus on yksityishenkilöille 270 €/h (338,85 €/h sis. alv 25,5 %) ja yrityksille 300 €/h (376,50 €/h sis. alv 25,5 %). Päivystyksessä hinta on sama myös yöllä ja viikonloppuna.',
+    a: FEE_ANSWER,
   },
   {
     q: 'Milloin asianajajaan kannattaa ottaa yhteyttä?',

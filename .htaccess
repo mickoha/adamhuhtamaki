@@ -59,5 +59,10 @@ RewriteRule ^(.*)$ https://adamhuhtamaki.fi/$1 [L,R=301]
   Header set X-Robots-Tag "noindex, nofollow" env=SITE_IS_TEST
 </IfModule>
 
+# The site's own "Sivua ei löytynyt" page. Without this line the host looks for
+# its default error page, does not find it either, and shows Apache's bare one.
+# The response status stays 404.
+ErrorDocument 404 /404.html
+
 # Old URLs → new ones. Add a line per renamed page instead of letting it 404:
 # RewriteRule ^vanha-sivu/?$ /uusi-sivu/ [L,R=301]

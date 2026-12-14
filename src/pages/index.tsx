@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import SEO from '@/components/SEO';
 import JsonLd from '@/components/JsonLd';
 import {
@@ -50,7 +51,21 @@ export default function Home() {
           title="Rikospäivystys 24/7 – vastaan puhelimeen itse"
           intro={[
             'Rikospäivystykseni palvelee ympäri vuorokauden, myös öisin, viikonloppuisin ja pyhinä. Vastaan päivystysnumeroon itse. Jos en pääse vastaamaan, soitan takaisin heti, kun vapaudun oikeussalista tai poliisiasemalta.',
-            'Soita heti, kun sinut tai läheisesi on otettu kiinni, sinut on kutsuttu poliisikuulusteluun tai saat tiedon esitutkinnasta. Avustan sekä rikoksesta epäiltyjä että asianomistajia. Ensimmäinen arvio puhelimessa on 0 €, ja selvitän samalla, kattaako oikeusapu, määrätty puolustaja tai vakuutuksen oikeusturva asianajokulut – aina ennen kuin mitään laskutetaan.',
+            <>
+              Soita heti, kun sinut tai läheisesi on otettu kiinni, sinut on{' '}
+              <Link
+                href="/asianajaja-kuulusteluun/"
+                data-track-click="paivystys_kuulustelu"
+                className="underline underline-offset-4 transition-colors hover:text-site-accent-300"
+              >
+                kutsuttu poliisikuulusteluun
+              </Link>{' '}
+              tai saat tiedon esitutkinnasta. Avustan sekä rikoksesta epäiltyjä
+              että asianomistajia. Ensimmäinen arvio puhelimessa on 0 €, ja
+              selvitän samalla, kattaako oikeusapu, määrätty puolustaja tai
+              vakuutuksen oikeusturva asianajokulut – aina ennen kuin mitään
+              laskutetaan.
+            </>,
           ]}
           panelNote="Vastaan itse, 24/7."
         />

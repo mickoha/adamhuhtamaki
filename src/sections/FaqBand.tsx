@@ -1,8 +1,27 @@
+import Link from 'next/link';
 import type { StaticImageData } from 'next/image';
 import ImageComponent from '@/components/ImageComponent';
 import PhotoSlot from '@/components/PhotoSlot';
 import { FaqItem } from '@/data/faq';
 import { trackEvent } from '@/utils/analytics';
+
+/** The answer, with the item's one linked phrase if it has one. */
+function Answer({ item }: { item: FaqItem }) {
+  if (!item.link || !item.a.includes(item.link.text)) return <>{item.a}</>;
+  const [before, ...rest] = item.a.split(item.link.text);
+  return (
+    <>
+      {before}
+      <Link
+        href={item.link.href}
+        className="text-site-accent-300 underline underline-offset-4 transition-colors hover:text-site-text"
+      >
+        {item.link.text}
+      </Link>
+      {rest.join(item.link.text)}
+    </>
+  );
+}
 
 interface FaqBandProps {
   title: string;
@@ -102,7 +121,7 @@ export default function FaqBand({
               </svg>
             </summary>
             <p className="site-fade mb-[26px] max-w-[78ch] text-[15.5px] leading-[1.75] text-site-neutral-300 max-md:text-[14.5px]">
-              {item.a}
+              <Answer item={item} />
             </p>
           </details>
         ))}

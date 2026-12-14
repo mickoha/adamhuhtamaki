@@ -71,6 +71,7 @@ export const DRAWER_LINKS: NavLink[] = [
 export const FOOTER_SERVICES: NavLink[] = [
   { label: 'Rikosasianajaja Helsingissä', href: '/rikosasianajaja/' },
   { label: 'Pakkokeinot', href: '/pakkokeinot/' },
+  { label: 'Asianajaja kuulusteluun', href: '/asianajaja-kuulusteluun/' },
   { label: 'Vahingonkorvaus', href: '/vahingonkorvaus/' },
   { label: 'Riidanratkaisu', href: '/riidanratkaisu/' },
 ];

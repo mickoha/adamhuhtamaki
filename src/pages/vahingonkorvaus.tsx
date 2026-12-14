@@ -8,6 +8,7 @@ import {
   SITE_URL,
 } from '@/data/schema';
 import {
+  KORVAUS_ANSWERS,
   KORVAUS_BLOCKS,
   KORVAUS_FAQ,
   KORVAUS_MATTER_TYPES,
@@ -22,6 +23,7 @@ import CookieConsent from '@/components/CookieConsent';
 import EmergencyFab from '@/components/EmergencyFab';
 import ServiceHero from '@/sections/ServiceHero';
 import ServiceBlocks from '@/sections/ServiceBlocks';
+import AnswerBlocks from '@/sections/AnswerBlocks';
 import FaqBand from '@/sections/FaqBand';
 import Contact from '@/sections/Contact';
 
@@ -95,6 +97,11 @@ export default function Vahingonkorvaus() {
           title="Korvausasiat, joita hoidan"
           kicker="Vaatimus tai vastanäyttö"
           blocks={KORVAUS_BLOCKS}
+        />
+        <AnswerBlocks
+          section="korvauksen_vaatiminen"
+          blocks={KORVAUS_ANSWERS}
+          continues
         />
         <FaqBand
           title="Usein kysytyt kysymykset vahingonkorvauksista"

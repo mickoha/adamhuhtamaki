@@ -49,9 +49,13 @@ soitolla päivystysnumeroon tai yhteydenottopyynnöllä etusivun lomakkeella.
   laillisuuden riitauttaminen. Jos poliisi vaatii läheisesi vangitsemista, voit
   soittaa päivystysnumeroon hänen puolestaan. Vangitsemisistunto on
   järjestettävä viimeistään neljäntenä vuorokautena kiinniotosta.
+- [Asianajaja kuulusteluun](https://adamhuhtamaki.fi/asianajaja-kuulusteluun/):
+  epäillyn ja asianomistajan oikeudet poliisikuulustelussa, valmistautuminen,
+  asianajajan tehtävät kuulustelussa ja kulut.
 - [Vahingonkorvaus rikoksesta](https://adamhuhtamaki.fi/vahingonkorvaus/):
   laadin korvausvaatimuksia vahinkoa kärsineille ja torjun perusteettomia
-  vaatimuksia rikos- ja siviiliasioissa.
+  vaatimuksia rikos- ja siviiliasioissa. Sivulla myös korvausvaatimuksen
+  esittäminen, vanhentuminen ja valtion maksama rikosvahinkokorvaus.
 - [Riidanratkaisu](https://adamhuhtamaki.fi/riidanratkaisu/): työsuhde- ja
   sopimusriidat sekä kuluttajariidat, neuvotellen tai oikeudessa.
 - [Yhteystiedot](https://adamhuhtamaki.fi/yhteystiedot/): päivystysnumero,

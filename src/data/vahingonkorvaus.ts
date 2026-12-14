@@ -1,10 +1,12 @@
 import type { FaqItem } from '@/data/faq';
+import type { AnswerBlock } from '@/data/kuulustelu';
 import type { DisputeBlock } from '@/data/riidanratkaisu';
 
 /**
  * Content for the vahingonkorvaus page (.claude/design/vahingonkorvaus/).
  *
- * Client-supplied and final — ships verbatim, first person singular
+ * Blocks and the first three FAQ answers are client-supplied and final: they
+ * ship verbatim, first person singular
  * ("hoidan", "laadin", "torjun", "varmistan").
  *
  * The page's signature is block 01's paired roles: the office works both sides
@@ -42,6 +44,79 @@ export const KORVAUS_BLOCKS: DisputeBlock[] = [
   },
 ];
 
+/**
+ * Claiming damages in a criminal case, one question per section.
+ *
+ * Checked on 14.12.2026 against Finlex (laki oikeudenkäynnistä rikosasioissa
+ * 3:1, 3:9 and 3:10, vahingonkorvauslaki 5:2, 5:2 c and 5:6, laki velan
+ * vanhentumisesta 4 and 7 §, ulosottokaari 2:24, rikosvahinkolaki 23 and 25 §)
+ * and Valtiokonttori's page.
+ *
+ * CHECK IN JANUARY 2027: Valtiokonttori resets the maximum amounts and the
+ * 260 € deduction every three years, last at the start of 2024.
+ */
+export const KORVAUS_ANSWERS: AnswerBlock[] = [
+  {
+    question: 'Miten vahingonkorvausta vaaditaan rikosasiassa?',
+    intro: [
+      'Esitä korvausvaatimus jo esitutkinnassa tai syyttäjälle. Syyttäjän on pyynnöstäsi ajettava vaatimustasi syytteen yhteydessä, jos se onnistuu ilman olennaista haittaa eikä vaatimus ole ilmeisen perusteeton.',
+      'Jos syyttäjä ei aja vaatimusta tai haluat esittää sen itse, tuomioistuin antaa sinulle määräajan. Myöhästynyt vaatimus voidaan jättää tutkimatta rikosasian yhteydessä, ja silloin sitä on ajettava erillisessä riita-asiassa. Laadin vaatimuksen perusteluineen ja ajan sitä käräjäoikeudessa.',
+    ],
+    link: {
+      lead: 'Lue lisää:',
+      label: 'asianajaja kuulusteluun',
+      href: '/asianajaja-kuulusteluun/',
+    },
+  },
+  {
+    question: 'Mitä korvauksia pahoinpitelyn uhri voi saada?',
+    intro: [
+      'Pahoinpitelyn uhri voi vaatia korvausta hoitokuluista, ansionmenetyksestä, kivusta ja särystä sekä pysyvästä haitasta. Jos henkilökohtaista koskemattomuutta on loukattu vakavasti, korvausta voi saada myös kärsimyksestä.',
+      'Kivun ja säryn korvaus riippuu vamman laadusta ja vaikeusasteesta, hoidosta ja siitä, kuinka kauan haitta kestää.',
+      'Säilytä lääkärinlausunnot, kuitit ja selvitys poissaolosta töistä. Niillä vahinko näytetään toteen.',
+    ],
+  },
+  {
+    question: 'Milloin rikosperusteinen vahingonkorvaus vanhenee?',
+    intro: [
+      'Rikoksesta johtuva korvausvelka ei vanhene niin kauan kuin rikoksesta voidaan nostaa syyte tai asia on vireillä tuomioistuimessa. Muuten vaatimus vanhenee yleensä kolmessa vuodessa siitä, kun sait tietää tai sinun olisi pitänyt tietää vahingosta ja siitä vastuussa olevasta.',
+      'Kun yksityishenkilölle on tuomittu korvaus, sen voi periä ulosotossa 20 vuoden ajan.',
+    ],
+  },
+  {
+    question: 'Mitä jos rikoksen tekijä ei maksa korvauksia?',
+    intro: [
+      'Voit hakea tuomittuja korvauksia Valtiokonttorilta tai periä ne ulosoton kautta. Sinun ei tarvitse yrittää periä korvausta ensin tekijältä.',
+    ],
+    items: [
+      {
+        lead: 'Hakuaika:',
+        text: 'kolme vuotta lainvoimaisesta tuomiosta. Jos asiaa ei ole käsitelty tuomioistuimessa, kymmenen vuotta rikoksesta.',
+      },
+      {
+        lead: 'Edellytykset:',
+        text: 'rikos on yleensä ilmoitettava poliisille, ja jos asia käsitellään oikeudessa, korvausta on vaadittava siellä.',
+      },
+      {
+        lead: 'Enimmäismäärät:',
+        text: 'kivusta ja särystä enintään 14 500 € ja kärsimyksestä yleensä enintään 4 300 €, kun rikos on tapahtunut 1.1.2024 tai myöhemmin. Seksuaalirikoksissa kärsimyksen enimmäismäärä on suurempi.',
+      },
+      {
+        lead: 'Vähennykset:',
+        text: 'korvauksista vähennetään 260 € sekä muualta, esimerkiksi vakuutuksesta, saadut korvaukset.',
+      },
+    ],
+    outro: [
+      'Valtiokonttori korvaa pääasiassa henkilövahinkoja. Esinevahingoista se maksaa vain erityisin edellytyksin.',
+    ],
+    link: {
+      lead: 'Lähde:',
+      label: 'Valtiokonttorin rikosvahinkokorvaukset',
+      href: 'https://www.valtiokonttori.fi/palvelut/korvaus-ja-vahinkopalvelut/rikosvahinkokorvaukset/',
+    },
+  },
+];
+
 /** Shared answers for the visible FAQ and this page's FAQPage schema. */
 export const KORVAUS_FAQ: FaqItem[] = [
   {
@@ -58,7 +133,7 @@ export const KORVAUS_FAQ: FaqItem[] = [
   },
   {
     q: 'Milloin vahingonkorvausvaatimus pitää esittää?',
-    a: 'Rikosasiassa korvausvaatimus on suositeltavaa esittää pääpiirteissään jo poliisin esitutkinnassa, mutta se on yksilöitävä ja toimitettava tuomioistuimelle viimeistään ennen käräjäoikeuden pääkäsittelyä.',
+    a: 'Esitä vaatimus mieluiten jo poliisin esitutkinnassa. Viimeistään se on toimitettava tuomioistuimelle sen antamassa määräajassa. Muuten vaatimus voidaan jättää tutkimatta rikosasian yhteydessä.',
   },
 ];
 

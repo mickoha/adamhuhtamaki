@@ -56,7 +56,7 @@ const contentGroupFor = (path: string): string => {
   const p = path.split('?')[0].split('#')[0];
   if (p === '/' || p === '') return 'Etusivu';
   if (
-    /^\/(rikosasianajaja|pakkokeinot|riidanratkaisu|vahingonkorvaus)\/?$/.test(
+    /^\/(rikosasianajaja|pakkokeinot|asianajaja-kuulusteluun|riidanratkaisu|vahingonkorvaus)\/?$/.test(
       p,
     )
   ) {

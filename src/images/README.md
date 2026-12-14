@@ -86,6 +86,12 @@ vähäeleinen — kirkas kohta keskellä jää tekstin alle eikä näy.
 Sama sävyohje kuin muualla: kuvattu pimeässä tai mustaa vasten, ja
 tunnistettavia ihmisiä ei tarvita.
 
+### /asianajaja-kuulusteluun/
+
+Ei omia kuvia. Sivu käyttää uudelleen kuvia `yksityishenkilot.jpg`
+(hero-muotokuva ja mobiilin tausta, tummennus 0,2), `rikosasianajaja-ukk.jpg`
+(hero ground) ja `pakkokeinot-ukk.jpg` (UKK-palkin tausta).
+
 ### /rikosasianajaja/
 
 | File | Slot | Supply at | Treatment |
